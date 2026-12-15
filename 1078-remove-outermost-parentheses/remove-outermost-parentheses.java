@@ -1,7 +1,7 @@
 class Solution {
     public String removeOuterParentheses(String s) {
 
-        String ans = "";
+        StringBuilder sb = new StringBuilder();
         int count=0;
         for(char ch : s.toCharArray())
         {
@@ -9,7 +9,7 @@ class Solution {
             {
                 if(count>0)
                 {
-                    ans+=ch;
+                    sb.append(ch);
                 }
                 count++;
             }
@@ -18,11 +18,11 @@ class Solution {
                 count--;
                 if(count>0)
                 {
-                    ans+=ch;
+                    sb.append(ch);
                 }
             }
         }
-        return ans;
+        return sb.toString();
         
     }
 }
