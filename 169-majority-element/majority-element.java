@@ -22,19 +22,8 @@ class Solution {
                 }
             }
         }
-        int count2=0;
-        for(int i:nums)
-        {
-            if(i==candidate)
-            {
-                count2++;
-            }
-        }
+        
 
-        if(count2>nums.length/2)
-        {
-            return candidate;
-        }
-        return -1;
+        return candidate;
     }
 }
