@@ -1,22 +1,24 @@
 class Solution {
     public boolean isAnagram(String s, String t) {
         
+        if(s.length()!=t.length())
+        {
+            return false;
+        }
         int freq1[] = new int[26];
-        int freq2[] = new int[26];
-
-        for(char ch:s.toCharArray())
+        for(int i=0;i<s.length();i++)
         {
-            freq1[ch-'a']++;
+            freq1[s.charAt(i)-'a']++;
+            freq1[t.charAt(i)-'a']--;
         }
-        for(char ch:t.toCharArray())
+        for(int i:freq1)
         {
-            freq2[ch-'a']++;
+            if(i!=0)
+            {
+                return false;
+            }
         }
-        if(Arrays.equals(freq1, freq2))
-        {
-            return true;
-        }
-        return false;
+        return true;
         
     }
 }
