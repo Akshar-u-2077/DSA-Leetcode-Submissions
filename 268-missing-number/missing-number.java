@@ -6,10 +6,7 @@ class Solution {
         {
             sum+=i;
         }
-        for(int i=0;i<=nums.length;i++)
-        {
-            Esum+=i;
-        }
+        Esum=(nums.length*(nums.length+1)/2);
         return Math.abs(Esum-sum);
     }
 }
